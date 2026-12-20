@@ -87,7 +87,6 @@ namespace SaberFactory.UI.CustomSaber.Views
             }
         }
 
-        private bool ShowThumbstickMessage => _pluginConfig.ControlTrailWithThumbstick;
         [Inject] private readonly EditorInstanceManager _editorInstanceManager = null;
         [Inject] private readonly MainAssetStore _mainAssetStore = null;
         [Inject] private readonly PlayerDataModel _playerDataModel = null;
@@ -95,7 +94,6 @@ namespace SaberFactory.UI.CustomSaber.Views
         [Inject] private readonly TrailConfig _trailConfig = null;
 
         [Inject] private readonly TrailPreviewer _trailPreviewer = null;
-        [Inject] private readonly IVRPlatformHelper _vrPlatformHelper = null;
 
         private bool _dirty;
 
@@ -140,22 +138,10 @@ namespace SaberFactory.UI.CustomSaber.Views
             CreateTrail(_editorInstanceManager.CurrentSaber);
 
             _editorInstanceManager.OnSaberInstanceCreated += CreateTrail;
-
-            // if (_instanceTrailData != null && _pluginConfig.ControlTrailWithThumbstick)
-            // {
-            //     _trailFloatLength = _instanceTrailData.Length;
-            //     _vrPlatformHelper.joystickWasNotCenteredThisFrameEvent += OnjoystickWasNotCenteredThisFrameEvent;
-            // }
-
         }
 
         public override void DidClose()
         {
-
-            // if (_instanceTrailData != null && _pluginConfig.ControlTrailWithThumbstick)
-            // {
-            //     _vrPlatformHelper.joystickWasNotCenteredThisFrameEvent -= OnjoystickWasNotCenteredThisFrameEvent;
-            // }
 
             _editorInstanceManager.OnSaberInstanceCreated -= CreateTrail;
 

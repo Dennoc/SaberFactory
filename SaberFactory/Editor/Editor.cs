@@ -3,7 +3,6 @@ using System.Threading;
 using System.Threading.Tasks;
 using IPA.Loader;
 using SaberFactory.Configuration;
-using SaberFactory.HarmonyPatches;
 using SaberFactory.Helpers;
 using SaberFactory.Instances;
 using SaberFactory.Models;
@@ -80,7 +79,7 @@ namespace SaberFactory.Editor
             _sfLogoAnim = new SFLogoAnim(embeddedAssetLoader);
 
             Instance = this;
-            GameplaySetupViewPatch.EntryEnabled = _pluginConfig.ShowGameplaySettingsButton;
+            
         }
 
         public void Dispose()

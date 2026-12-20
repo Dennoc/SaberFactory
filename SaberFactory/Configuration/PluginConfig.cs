@@ -36,12 +36,6 @@ namespace SaberFactory.Configuration
         // Show additional trail settings
         public bool ShowAdvancedTrailSettings { get; set; } = false;
 
-        // Show the the "sabers" button in the gameplay settings (button beside "colors")
-        public bool ShowGameplaySettingsButton { get; set; } = true;
-
-        // Control the trail width and length with the thumbstick when in the trail editor
-        public bool ControlTrailWithThumbstick { get; set; } = true;
-
         // A multiplier for the sounds a saber may have (e.g. plasma katana startup sound)
         public float SaberAudioVolumeMultiplier { get; set; } = 1;
         

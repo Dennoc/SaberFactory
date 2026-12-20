@@ -19,13 +19,17 @@ jobs:
       max-parallel: 2 # Sadly have to set this to either 1 or 2 because else github rate limits when downloading the Heck dependency
       matrix: # Currently pinning to this version because 1.42.1 isn't available yet, but shouldn't really break, because its just a minor version release
         include:
+              - bs-define: V_1_47_0
+                game-version: 1.47.0
+                additional-deps: '{"Heck":"^1.8.2", "SiraUtil":"^3.5.1", "BeatSaberMarkupLanguage":"^1.14.3"}'
+
               - bs-define: V_1_42_0
                 game-version: 1.42.0
-                additional-deps: '{"Heck":"^1.8.2", "SiraUtil":"^3.1.14", "BeatSaberMarkupLanguage":"^1.12.4"}'
+                additional-deps: '{"Heck":"^1.8.2", "SiraUtil":"^3.3.1", "BeatSaberMarkupLanguage":"^1.14.1"}'
             
               - bs-define: V_1_40_8
                 game-version: 1.40.8
-                additional-deps: '{"Heck":"^1.8.2", "SiraUtil":"^3.1.14", "BeatSaberMarkupLanguage":"^1.12.4"}'
+                additional-deps: '{"Heck":"^1.8.2", "SiraUtil":"^3.2.1", "BeatSaberMarkupLanguage":"^1.12.5"}'
             
             
     
