@@ -42,6 +42,7 @@ namespace SaberFactory
             }
 
             zenjector.UseLogger(logger);
+            zenjector.UseHttpService();
 
             #if V1_47_0
                 logger.Info("Running Saber Factory For Version 1.47.0");
